@@ -1,0 +1,7 @@
+dlib-bin
+face_recognition_models
+setuptools<81
+numpy
+pillow
+requests
+click
